@@ -1,0 +1,26 @@
+uuid: 4c374523-cf0b-4421-a8e6-4784b297db16
+langcode: en
+status: true
+dependencies: {  }
+label: null
+id: cfe78afbae
+name: 'Varnish BAN all'
+invalidationtype: everything
+hostname: varnish
+port: 80
+path: .
+request_method: BAN
+scheme: http
+verify: true
+headers:
+  -
+    field: Purge-Cache-Tags
+    value: '.*'
+body: ''
+body_content_type: text/plain
+runtime_measurement: true
+timeout: 1.0
+connect_timeout: 1.0
+cooldown_time: 0.0
+max_requests: 100
+http_errors: true
